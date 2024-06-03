@@ -1,8 +1,5 @@
-# Maandag 10 Juni
-## Analyseren
-### Debriefing
-
-# Dinsdag 11 Juni
-# Woensdag 12 Juni
-# Donderdag 13 Juni
-# Vrijdag 14 Juni
+# Maandag 10 juni
+# Dinsdag 11 juni
+# Woensdag 12 juni
+# Donderdag 13 juni
+# Vrijdag 14 juni
