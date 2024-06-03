@@ -12,11 +12,11 @@
 
  > De code staat op Github en heeft een live url.
 
-# Maandag 4 Juni
+# Maandag 3 juni
 ## Analyseren
 ### Debriefing
 
-# Dinsdag 5 Juni
-# Woensdag 6 Juni
-# Donderdag 7 Juni
-# Vrijdag 8 Juni
+# Dinsdag 4 juni
+# Woensdag 5 juni
+# Donderdag 6 juni
+# Vrijdag 7 juni
