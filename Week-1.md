@@ -137,6 +137,15 @@ Alle vragen die wij hadden voorbereid zijn niet aan bod gekomen tijdens de brief
 Ik ben begonnen met npm install en json bestanden
 
 # Dinsdag 4 juni
+## Ontwerpen
+### Breakdown schets
+
+
+<img height="300" alt="Scherm­afbeelding 2024-06-04 om 14 25 09" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/1505e0e2-9f45-4218-b4ed-b44efc72281f">
+
+<img height="300" alt="Scherm­afbeelding 2024-06-04 om 14 25 38" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/cd8e6377-347d-4d2e-82b0-c318951fd138">
+
+
 # Woensdag 5 juni
 # Donderdag 6 juni
 # Vrijdag 7 juni
