@@ -167,4 +167,28 @@ Ik heb op woensdag een nieuw ontwerp gemaakt. Dit nieuwe ontwerp laat een previe
 
 
 # Donderdag 6 juni
+## Bouwen
+### Installation GA
+
+De afgelopen dagen was ik ook bezig met het opzetten van de GA API. Ik ben begonnen met bestanden aanmaken en daarna begon ik met `npm install`. Daarna was ik verder gegaan met environment variable, ik heb gebruik gemaakt van Dotenv. Ik heb het stappenplan gevolgd van [npm](https://www.npmjs.com/package/dotenv). 
+1. npm install dotenv;
+2. Create a .env file in the root of your project (add the key in the .env file);
+3. Import and configure Dotenv (add this code in server.js -> import dotenv from "dotenv";dotenv.config());
+4. Add parsing.
+
+Daarna heb ik een het [API QuickStart](https://developers.google.com/analytics/devguides/reporting/data/v1/quickstart-client-libraries) stappenplan gevolgd.
+1. Stap 1 en 2 waren al gedaan dus die kon ik overslaan;
+
+**Configure authentication**
+
+2. Voeg credential file toe (+ zet deze in de gitignore file)
+3. Add this line in the terminal (export GOOGLE_APPLICATION_CREDENTIALS="/credentials.json" -> example)
+
+**Install the client library**
+4. Om dit te doen heb ik dit [stappenplan](https://googleapis.dev/nodejs/analytics-data/latest/index.html#installing-the-client-library) gevolgd.
+5. Maak een bestand aan 'index.js';
+6. Voeg de code toe die in het voorbeeld staat;
+7. Terug naar Configure autentication stappenplan;
+8. Bovenaan het bestand moet je het propertyID toevoegen
+
 # Vrijdag 7 juni
