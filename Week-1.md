@@ -145,7 +145,26 @@ Ik ben begonnen met npm install en json bestanden
 
 <img height="300" alt="Scherm­afbeelding 2024-06-04 om 14 25 38" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/cd8e6377-347d-4d2e-82b0-c318951fd138">
 
-
 # Woensdag 5 juni
+## Ontwerpen
+### Orienterende schetsen
+
+Ik heb oriënterende schetsen gemaakt van data visualization, Ik ga hier later een nettere ontwerp van maken. Dit was vooral om gedachten en processen te verkennen door middel van schetsen.
+
+<img height="300" alt="Scherm­afbeelding 2024-06-06 om 09 47 20" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/dde68dee-d5d0-445c-8ac6-a4dcac71c6ba">
+
+### Sitemap
+
+Daarna heb ik een sitemap gemaakt om te verkennen hoeveel pagina's er uiteindelijk horen te komen.
+
+<img width="750" alt="Scherm­afbeelding 2024-06-06 om 09 46 46" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/90b03b14-99ef-416b-adaf-3fa1a7450e3e">
+
+### Ontwerp
+
+Ik heb op woensdag een nieuw ontwerp gemaakt. Dit nieuwe ontwerp laat een preview zien op een het dashboard, in de eerdere schets was het dashboard nog een beetje nietszeggende, maar door een preview data toe te voegen heeft het meer waarde.
+
+<img width="750" alt="Scherm­afbeelding 2024-06-06 om 09 46 59" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/924c84d5-40fa-4513-85a4-70a5820ff8f2">
+
+
 # Donderdag 6 juni
 # Vrijdag 7 juni
