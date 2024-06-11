@@ -96,7 +96,22 @@ app.get('/dashboard', function (request, response) {
 });
 ```
 
-# Woensdag 12 juni
+### Login page design
 
+De 2e pagina die ik heb gemaakt is de login pagina, dit is een pagina zonder data dus hiervoor hoefde ik in de server alleen een route aan te maken. Voor deze pagina had ik inspiratie gedaan op verschillende sites, vanuit daar heb ik mijn design gebaseerd. Ik had al als idee om een gradient als background te doen, om het verder te matchen met de preface page heb ik hier ook het glass-effect toegevoegd.
+
+<img height="300" alt="Scherm­afbeelding 2024-06-11 om 14 25 19" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/6c26cf73-d169-447c-a141-faef0b00d3b6">
+
+### Login page responsive design
+
+Daarna heb ik het met een mediaquery responsive gemaakt.
+
+<img height="300" alt="Scherm­afbeelding 2024-06-11 om 14 25 19" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/6c26cf73-d169-447c-a141-faef0b00d3b6">
+
+<img height="300" alt="Scherm­afbeelding 2024-06-11 om 14 25 39" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/0f225ea7-dc60-4862-9e20-ceb948f6278a">
+
+<img height="300" alt="Scherm­afbeelding 2024-06-11 om 14 25 57" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/1bf02b25-f583-4794-8e89-9245647fe3ad">
+
+# Woensdag 12 juni
 # Donderdag 13 juni
 # Vrijdag 14 juni
