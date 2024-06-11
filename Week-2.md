@@ -28,6 +28,22 @@ app.get('/', async function (request, response) {
   response.render('index', {apiResponse: apiResponse})
 })
 ```
+### Responsive images
+
+Om layout-shifts te verkomen heb ik via sizes toegevoegd, daarnaast heb ik ook 2 andere formats toegevoegd, dit heb ik gedaan omdat het de performance verbeterd.
+
+```
+<picture class="orb-1">
+
+<source srcset="https://cdn.prod.website-files.com/618ce432112db910368c7f42/656ef5e00be1d5284aa75b76_fresk_Orb_grain_01?format=avif 500w" type="images/avif" sizes="(max-width: 1439px) 56vw, 40vw">
+
+<source srcset="https://cdn.prod.website-files.com/618ce432112db910368c7f42/656ef5e00be1d5284aa75b76_fresk_Orb_grain_01?format=webp 500w" type="images/webp" sizes="(max-width: 1439px) 56vw, 40vw">
+
+<img src="https://cdn.prod.website-files.com/618ce432112db910368c7f42/656ef5e00be1d5284aa75b76_fresk_Orb_grain_01.png" 
+width="250" height="250"  alt="" loading="lazy">
+
+</picture>
+```
 
 ### Mobile first
 
