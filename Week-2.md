@@ -81,6 +81,20 @@ Op dinsdag ben ik verder gegaan met responsive design op de preface page. Doorda
 
 <img height="300" alt="Scherm­afbeelding 2024-06-11 om 12 06 59" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/7645a3dd-e500-4d73-b186-6105dc6e82bc">
 
+### Routes
+
+Ik heb in de server.js file nieuwe routes toegevoegd. In het index file wordt geen data aan mee gegeven, bij de dashboard wel, hier ga ik nader nog aanpassingen aanmaken zodat ik op de dashboardpage dynamische data kan tonen.
+
+```
+app.get('/', function (request, response) {
+  response.render('index');
+});
+
+// Route for the dashboard page
+app.get('/dashboard', function (request, response) {
+  response.render('dashboard');
+});
+```
 
 # Woensdag 12 juni
 
