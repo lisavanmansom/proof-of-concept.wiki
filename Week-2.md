@@ -31,7 +31,7 @@ app.get('/', async function (request, response) {
 
 ### Mobile first
 
-Daarna ben ik gestart met het design realiseren. Ik ben gestart met mobile first, op dinsdag was ik verder gegaan met responsive design
+Daarna ben ik gestart met het design realiseren. Ik ben gestart met mobile first, op dinsdag was ik verder gegaan met responsive design. Omdat ik nog routes moet maken heb ik op dit moment de grid-layout, later als ik routes ga maken komt wel data in de blokken (LinkedIn, google, hotjar). Dan wordt de data getoond als een soort predashboard en dan kan je door klikken als je naar de dashboard wilt met de officiële data.
 
 <img width="267" alt="Scherm­afbeelding 2024-06-10 om 17 22 58" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/61c2fee4-ec9a-402d-b811-af0e34b3ec33">
 <img width="267" alt="Scherm­afbeelding 2024-06-10 om 17 23 16" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/9091f583-4f0c-43a2-8a08-9a852e792d8f">
@@ -44,6 +44,29 @@ Daarna had ik een html validator test gedaan, ik had iets van 10 errors, ik heb 
 <img width="750" alt="Scherm­afbeelding 2024-06-10 om 16 56 35" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/347a5f63-c956-4fb9-adc9-f2907670eea3">
 
 # Dinsdag 11 juni
+## Bouwen
+### Responsive design
+
+Op dinsdag ben ik verder gegaan met responsive design op de preface page. Doordat ik gebruik maak van afbeeldingen in de achtergrond heb ik meerdere mediaqueries gebruikt.
+
+<img height="300" alt="Scherm­afbeelding 2024-06-11 om 12 04 26" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/b356041a-742f-40d4-9f84-7a59a0986931">
+
+<img height="300" alt="Scherm­afbeelding 2024-06-11 om 12 04 53" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/d4dfcced-ed4f-4cb6-92f6-1b62c2161222">
+
+<img height="300" alt="Scherm­afbeelding 2024-06-11 om 12 05 16" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/b08505ea-afad-4d95-bb96-f242cf00f2b1">
+
+<img height="300" alt="Scherm­afbeelding 2024-06-11 om 12 05 37" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/12285c84-6ede-451c-9d13-72d54baf039a">
+
+<img height="300" alt="Scherm­afbeelding 2024-06-11 om 12 05 58" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/9a1829d9-ccbc-4fc7-8a23-ebfc5154ecd4">
+
+<img height="300" alt="Scherm­afbeelding 2024-06-11 om 12 06 15" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/a28bd603-1430-4c06-9e5b-3923a4e06680">
+
+<img height="300" alt="Scherm­afbeelding 2024-06-11 om 12 06 34" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/a6b83c34-2ad3-4cee-b208-2c7bddd8135a">
+
+<img height="300" alt="Scherm­afbeelding 2024-06-11 om 12 06 59" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/7645a3dd-e500-4d73-b186-6105dc6e82bc">
+
+
 # Woensdag 12 juni
+
 # Donderdag 13 juni
 # Vrijdag 14 juni
