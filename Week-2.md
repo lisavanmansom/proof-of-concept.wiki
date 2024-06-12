@@ -123,9 +123,11 @@ Op woensdag was ik begonnen met het maken van een ontwerp voor de officiële dat
 ## Bouwen
 ### Line chart
 
-Omdat de opdrachtgever een data overzicht wilt heb ik besloten om van grafieken gebruik te maken. In de onderstaande grafiek laat ik de 'firstSessionDate' zien van de 'ActiveUser', door deze grafiek kunnen ze de toename van sessies zien. Om dit te realiseren maak ik gebruik van Chart.js als plugin.
+Omdat de opdrachtgever een data overzicht wilt heb ik besloten om van grafieken gebruik te maken. In de onderstaande grafiek laat ik de 'firstSessionDate' en 'continent' zien, beide hebben als metric de 'ActiveUser', door deze grafieken kunnen ze de toename van sessies zien. Om dit te realiseren maak ik gebruik van Chart.js als plugin.
  
-<img width="500" alt="Scherm­afbeelding 2024-06-12 om 16 31 25" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/0b8b4310-2020-41be-8ca1-167332820d50">
+<img height="400" alt="Scherm­afbeelding 2024-06-12 om 16 31 25" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/0b8b4310-2020-41be-8ca1-167332820d50">
+
+<img height="400" alt="Scherm­afbeelding 2024-06-12 om 19 25 52" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/29ca1116-dfb7-4512-b6bc-69a4c2e4b355">
 
 #### Server code
 
@@ -220,6 +222,24 @@ Na het aanroepen van de data in de server heb ik in een ejs file een canvas gebr
         }
     });
 </script>
+```
+
+#### Landen en steden data
+
+Daarna heb ik een van de landen en steden data ingeladen, dit wordt geen grafiek, momenteel gebruik ik daar een 'p' voor als element maar aangezien het een lijst is ga ik het nader aanpassen.
+
+```
+<article>
+    <% country.rows.slice(0, 30).forEach(function(row) { %>
+        <p><%= row.dimensionValues[0].value %>: <%= row.metricValues[0].value %></p>
+    <% }) %>
+    </article>
+
+    <article>
+        <% city.rows.slice(0, 30).forEach(function(row) { %>
+            <p><%= row.dimensionValues[0].value %>: <%= row.metricValues[0].value %></p>
+        <% }) %>
+    </article>
 ```
 
 # Donderdag 13 juni
