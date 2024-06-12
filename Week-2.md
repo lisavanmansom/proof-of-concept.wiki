@@ -120,6 +120,107 @@ Op woensdag was ik begonnen met het maken van een ontwerp voor de officiële dat
 
 <img width="750" alt="Scherm­afbeelding 2024-06-12 om 11 11 13" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/f3b53bc8-85e0-436b-8d1a-fb179309dc2f">
 
+## Bouwen
+### Line chart
+
+Omdat de opdrachtgever een data overzicht wilt heb ik besloten om van grafieken gebruik te maken. In de onderstaande grafiek laat ik de 'firstSessionDate' zien van de 'ActiveUser', door deze grafiek kunnen ze de toename van sessies zien. Om dit te realiseren maak ik gebruik van Chart.js als plugin.
+ 
+<img width="500" alt="Scherm­afbeelding 2024-06-12 om 16 31 25" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/0b8b4310-2020-41be-8ca1-167332820d50">
+
+#### Server code
+
+Om deze data aan te roepen in heb ik een route gemaakt in de server. Ik maak gebruik van dimensions en metrics, door het combineren van deze 2 core reporting queries kan je grafieken maken.
+
+```
+app.get('/dashboard', async function (request, response) {
+  const [apiProgress] = await analyticsDataClient.runReport({
+    property: `properties/${propertyId}`,
+    dateRanges: [
+      {
+        startDate: '2023-06-01',
+        endDate: 'today',
+      },
+    ],
+    dimensions: [
+      {
+        name: 'firstSessionDate',
+      },
+    ],
+    metrics: [
+      {
+        name: 'activeUsers',
+      },
+    ],
+  });
+  response.render('dashboard', {data: apiProgress})
+})
+```
+
+#### JS code
+
+Na het aanroepen van de data in de server heb ik in een ejs file een canvas gebruikt, daaronder staan de scripts. Ik heb een aantal comments in de code nog staan zodat ik later nog aanpassingen kan maken, de comments hebben vooral te maken op het styling gebied van de grafiek.
+
+```
+<div>
+        <canvas id="progressChart" width="200" height="400" ></canvas>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        const ctx = document.getElementById('progressChart').getContext('2d');
+    
+        // Sort data rows by metric value in ascending order
+        const sortedData = <%- JSON.stringify(data.rows.sort((a, b) => a.metricValues[0].value - b.metricValues[0].value)) %>;
+    
+        new Chart(ctx, {
+            type: 'line', 
+            data: {
+                labels: sortedData.map(row => row.dimensionValues[0].value),
+                datasets: [{
+                    label: 'dimension firstSessionDate',
+                    data: sortedData.map(row => row.metricValues[0].value),
+                    borderWidth: 2, // Adjust border width
+                    fill: false, // Ensure the line is not filled
+                    borderColor: '#B9FFB7', // Customize the line color
+                    backgroundColor: 'black', // Customize the fill color
+                    tension: 0.5 // Customize the line tension (curviness)
+                }]
+            },
+            options: {
+            responsive: true,
+            maintainAspectRatio: false, // Allow the chart to resize according to the canvas size
+            scales: {
+                x: {
+                    grid: {
+                        display: false // Remove grid lines on the x-axis
+                    }
+                },
+                y: {
+                    beginAtZero: true,
+                    grid: {
+                        display: false // Remove grid lines on the y-axis
+                    }
+                }
+            },
+            plugins: {
+                legend: {
+                    labels: {
+                        font: {
+                            size: 14 // Change the font size of the legend
+                        }
+                    }
+                }
+            },
+            elements: {
+                point: {
+                    radius: 5, // Customize the point size
+                    backgroundColor: '#B9FFB7' // Customize the point color
+                }
+            }
+        }
+    });
+</script>
+```
 
 # Donderdag 13 juni
 # Vrijdag 14 juni
