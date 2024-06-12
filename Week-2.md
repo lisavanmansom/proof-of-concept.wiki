@@ -113,5 +113,13 @@ Daarna heb ik het met een mediaquery responsive gemaakt.
 <img height="300" alt="Scherm­afbeelding 2024-06-11 om 14 25 57" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/1bf02b25-f583-4794-8e89-9245647fe3ad">
 
 # Woensdag 12 juni
+## Ontwerpen
+### Schets
+
+Op woensdag was ik begonnen met het maken van een ontwerp voor de officiële data page. Op deze pagina komen grafieken te staan die de data weergeeft, ik laat dit in het ontwerp nog een beetje open zodat ik verschillende mogelijkheden kan uittesten tijdens het bouwen.
+
+<img width="750" alt="Scherm­afbeelding 2024-06-12 om 11 11 13" src="https://github.com/lisavanmansom/proof-of-concept/assets/144007419/f3b53bc8-85e0-436b-8d1a-fb179309dc2f">
+
+
 # Donderdag 13 juni
 # Vrijdag 14 juni
